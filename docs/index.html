@@ -3,12 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kinderlieder</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Traditionelle deutsche Kinderlieder mit Liedtexten, Quellen und Sammlungen zum Stöbern.">
+  <meta name="theme-color" content="#fcfaf4">
+  <title>Kinderlieder – Liedtexte zum Mitsingen</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./search.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Kinderlieder</h1>
-  </main>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./"><span aria-hidden="true">♫</span> Kinderlieder</a>
+    <nav aria-label="Hauptnavigation"><a href="./" aria-current="page">Startseite</a><a href="./lieder/">Alle Lieder</a><a href="./sammlungen/">Sammlungen</a></nav>
+  </header>
+  <main id="inhalt" class="wrap">
+  <section class="hero" aria-labelledby="willkommen">
+    <div class="hero-copy">
+      <p class="eyebrow">Das Liederbuch zum Mitsingen</p>
+      <h1 id="willkommen">Kinderlieder<br><em>für jeden Tag.</em></h1>
+      <p>Vom ersten Frühlingslied bis zum Gute-Nacht-Klassiker. Finde den Text zu deinem Lieblingslied.</p>
+      <div class="home-search" data-home-search hidden><form class="search" role="search" action="./lieder/">
+    <label class="sr-only" for="liedsuche">Lied finden</label>
+    <input id="liedsuche" name="q" type="search" placeholder="Titel oder Liedanfang eingeben" autocomplete="off" maxlength="160">
+    <button type="submit">Suchen</button>
+  </form></div>
+      <noscript><a class="button" href="./lieder/">Zu allen Liedern</a></noscript>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="art-disc"></span><span class="art-staff"></span>
+      <span class="art-note art-note-main">♫</span><span class="art-note art-note-small">♪</span>
+      <span class="art-star art-star-top">✦</span><span class="art-star art-star-bottom">✧</span>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="themen">
+    <div class="section-heading"><h2 id="themen">Nach Themen stöbern</h2><a class="text-link" href="./sammlungen/">Alle Sammlungen</a></div>
+    <ul class="theme-grid"><li><a class="theme-card berry" href="./sammlungen/weihnachten/">
+      <span class="theme-icon" aria-hidden="true">❄</span>
+      <strong>Weihnachtslieder</strong><small>3 Lieder</small>
+    </a></li><li><a class="theme-card green" href="./sammlungen/tiere/">
+      <span class="theme-icon" aria-hidden="true">♫</span>
+      <strong>Tierlieder</strong><small>3 Lieder</small>
+    </a></li><li><a class="theme-card yellow" href="./sammlungen/fruehling/">
+      <span class="theme-icon" aria-hidden="true">✿</span>
+      <strong>Frühlingslieder</strong><small>3 Lieder</small>
+    </a></li><li><a class="theme-card lilac" href="./sammlungen/abend/">
+      <span class="theme-icon" aria-hidden="true">☾</span>
+      <strong>Abendlieder</strong><small>1 Lied</small>
+    </a></li></ul>
+  </section>
+  <div class="home-bottom section">
+    <section class="featured" aria-labelledby="empfehlung">
+      <p class="eyebrow">Lied im Spotlight</p>
+      <h2 id="empfehlung">Leise rieselt der Schnee</h2>
+      <p>Ein Winterklassiker von Eduard Ebel.</p>
+      <a class="button" href="./lieder/leise-rieselt-der-schnee/">Liedtext lesen</a>
+    </section>
+    <section aria-labelledby="klassiker">
+      <div class="section-heading"><h2 id="klassiker">Zum Mitsingen</h2><a class="text-link" href="./lieder/">Alle Lieder von A bis Z</a></div>
+      <ul class="song-list"><li>
+      <a href="./lieder/alle-voegel-sind-schon-da/">
+        <span class="song-icon" aria-hidden="true">♪</span>
+        <span><strong>Alle Vögel sind schon da</strong><small>Frühlingslieder</small></span>
+        <span class="row-marker" aria-hidden="true">›</span>
+      </a>
+    </li><li>
+      <a href="./lieder/der-mond-ist-aufgegangen/">
+        <span class="song-icon" aria-hidden="true">♪</span>
+        <span><strong>Der Mond ist aufgegangen</strong><small>Abendlieder</small></span>
+        <span class="row-marker" aria-hidden="true">›</span>
+      </a>
+    </li><li>
+      <a href="./lieder/summ-summ-summ/">
+        <span class="song-icon" aria-hidden="true">♪</span>
+        <span><strong>Summ, summ, summ</strong><small>Tierlieder</small></span>
+        <span class="row-marker" aria-hidden="true">›</span>
+      </a>
+    </li></ul>
+    </section>
+  </div></main>
+  <footer class="site-footer wrap"><a class="brand" href="./"><span aria-hidden="true">♫</span> Kinderlieder</a><p>Traditionelle Liedtexte zum Mitsingen</p></footer>
 </body>
 </html>
